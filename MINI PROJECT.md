@@ -105,6 +105,8 @@ The three inputs are A, B and Cin, and the two outputs are Sum and Cout.
 ### 1. Transistor-Level Schematic
 
 The CMOS Full Adder circuit is designed using Synopsys Custom Compiler.
+
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-12 150813" src="https://github.com/user-attachments/assets/6bec6670-1ba7-4dec-9cb1-8cdb6dba1c03" />
 
 
