@@ -31,6 +31,9 @@ A Full Adder is widely used in arithmetic circuits, processors, ALUs and digital
 
 The Full Adder can be implemented using CMOS technology with PMOS and NMOS transistors to perform the required logic operations.
 
+
+
+
 ### Boolean Expressions
 
 **Sum Output:**
