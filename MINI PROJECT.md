@@ -97,7 +97,11 @@ The circuit is implemented using PMOS and NMOS transistors to realize the Sum an
 
 The three inputs are A, B and Cin, and the two outputs are Sum and Cout.
 
+
+
 <img width="742" height="447" alt="Screenshot 2026-12-11 190617" src="https://github.com/user-attachments/assets/d1a93f62-7eda-4f87-8e09-43875b4f4eb7" />
+
+
 
 
 ## OUTPUT
